@@ -15,7 +15,7 @@ USE mydb;
 
 INSERT INTO employees (name, email, department, salary)
 VALUES
-('Dinesh', 'dinesh@gmail.com', 'IT', 250000),
+('Dinesh', 'dinesh@gmail.com', 'IT', 25000000),
 ('Rahul', 'rahul@gmail.com', 'HR', 45000),
 ('Priya', 'priya@gmail.com', 'Finance', 55000),
 ('Arun', 'arun@gmail.com', 'Development', 65000),
