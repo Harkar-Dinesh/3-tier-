@@ -19,5 +19,5 @@ VALUES
 ('Rahul', 'rahul@gmail.com', 'HR', 45000),
 ('Priya', 'priya@gmail.com', 'Finance', 155000),
 ('Arun', 'arun@gmail.com', 'Development', 650000),
-('Arun', 'arun@gmail.com', 'Development', 65000),
+('Arun', 'arun@gmail.com', 'Development', 615000),
 ('Sneha', 'sneha@gmail.com', 'Testing', 5000000);
