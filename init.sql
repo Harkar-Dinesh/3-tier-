@@ -17,7 +17,7 @@ INSERT INTO employees (name, email, department, salary)
 VALUES
 ('Dinesh', 'dinesh@gmail.com', 'IT', 25000000),
 ('Rahul', 'rahul@gmail.com', 'HR', 45000),
-('Priya', 'priya@gmail.com', 'Finance', 55000),
+('Priya', 'priya@gmail.com', 'Finance', 155000),
 ('Arun', 'arun@gmail.com', 'Development', 650000),
 ('Arun', 'arun@gmail.com', 'Development', 65000),
 ('Sneha', 'sneha@gmail.com', 'Testing', 5000000);
